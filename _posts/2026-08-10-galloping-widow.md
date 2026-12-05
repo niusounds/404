@@ -3,7 +3,7 @@ layout: post
 title: "ノルウェーの山に潜む偽りの旅人 ー ハリンガルの山の中男"
 date: 2026-01-01
 categories: [horror, norwegian-folklore]
-image: /assets/images/hallingdal-vildet.jpg
+image: /assets/images/hallingdal-scene.svg
 ---
 
 ![静寂の山道を歩く人影](/assets/images/hallingdal-scene.svg)

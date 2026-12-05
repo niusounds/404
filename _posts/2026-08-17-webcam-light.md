@@ -2,7 +2,6 @@
 layout: post
 title: "深夜3時のウェブカメラ"
 date: 2026-08-17 22:00:00 +0900
-banner: /assets/images/2026-08-17-webcam-light.svg
 ---
 
 実は自分の話なんだけど、ちょっと信じられない出来事があって、書かせてもらう。
