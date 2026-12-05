@@ -1051,19 +1051,33 @@ function playWhisper(text) {
 function setupNoise() {
   const canvas = document.getElementById('noise-canvas');
   const ctx = canvas.getContext('2d');
-  canvas.width = window.innerWidth;
-  canvas.height = window.innerHeight;
+  // 低解像度で描画し、CSS（image-rendering: pixelated）で引き伸ばす。
+  // 砂嵐の見た目はほぼ維持したまま、毎フレームのピクセル処理量を1/4に削減する。
+  const NOISE_SCALE = 0.5;
+  let idata = null;
+  let buffer32 = null;
+
+  function resize() {
+    canvas.width = Math.max(1, Math.round(window.innerWidth * NOISE_SCALE));
+    canvas.height = Math.max(1, Math.round(window.innerHeight * NOISE_SCALE));
+    idata = ctx.createImageData(canvas.width, canvas.height);
+    buffer32 = new Uint32Array(idata.data.buffer);
+  }
+  resize();
+  window.addEventListener('resize', resize);
 
   function noise() {
-    const idata = ctx.createImageData(canvas.width, canvas.height);
-    const buffer32 = new Uint32Array(idata.data.buffer);
-    for (let i = 0; i < buffer32.length; i++) {
-      const val = Math.random();
-      if (val < 0.01) buffer32[i] = 0xff0000ff;
-      else if (val < 0.1) buffer32[i] = 0xff000000;
-      else buffer32[i] = (Math.random() * 255) << 24;
+    // キャンバスは汚染レベル6まで opacity: 0（非表示）。
+    // 見えていない間は処理を丸ごとスキップする。
+    if (buffer32 && parseFloat(canvas.style.opacity || '0') > 0) {
+      for (let i = 0; i < buffer32.length; i++) {
+        const val = Math.random();
+        if (val < 0.01) buffer32[i] = 0xff0000ff;            // 1%: 赤の像素
+        else if (val < 0.1) buffer32[i] = 0xff000000;        // 9%: 黒（不透明）
+        else buffer32[i] = (((val - 0.1) * 283) << 24) >>> 0; // 黒・ランダムなアルファ値
+      }
+      ctx.putImageData(idata, 0, 0);
     }
-    ctx.putImageData(idata, 0, 0);
     requestAnimationFrame(noise);
   }
   noise();

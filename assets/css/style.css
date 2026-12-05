@@ -34,13 +34,16 @@ body {
 .film-grain::before {
   content: "";
   position: absolute;
-  top: -100%;
-  left: -100%;
-  width: 300%;
-  height: 300%;
+  /* 動きはvw/vh指定（画面上の移動量は従来と同一）。はみ出し防止に必要な
+     最小限の面積に縮小（300%×300%→約64%、テクスチャメモリも同比例に削減） */
+  top: -110vh;
+  left: -50vw;
+  width: 200vw;
+  height: 290vh;
   opacity: 0.06;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.2' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-  animation: grain-animation 0.5s steps(4) infinite;
+  /* 粒の跳ね周波数を8回/秒→4回/秒に（1ステップの移動量は従来と同一） */
+  animation: grain-animation 1s steps(4) infinite;
 }
 
 /* Vignette and scanlines overlay */
@@ -55,7 +58,9 @@ body {
     radial-gradient(circle, transparent 50%, rgba(0, 0, 0, 0.5) 100%),
     repeating-linear-gradient(0deg, transparent 0, rgba(0, 0, 0, 0.05) 1px, transparent 2px);
   opacity: 0.6;
-  animation: flicker 0.15s infinite;
+  /* 0.15s×60fps連続補間 → 約2.5回/秒の離散値に。振幅は同一で、
+     全画面合成が毎フレームではなくなり、アイドル状態に入れる */
+  animation: flicker 1.2s steps(3) infinite;
 }
 
 @keyframes grain-animation {
@@ -66,39 +71,39 @@ body {
   }
 
   10% {
-    transform: translate(-5%, -10%);
+    transform: translate(-15vw, -30vh);
   }
 
   20% {
-    transform: translate(-15%, 5%);
+    transform: translate(-45vw, 15vh);
   }
 
   30% {
-    transform: translate(7%, -25%);
+    transform: translate(21vw, -75vh);
   }
 
   40% {
-    transform: translate(-5%, 25%);
+    transform: translate(-15vw, 75vh);
   }
 
   50% {
-    transform: translate(-15%, 10%);
+    transform: translate(-45vw, 30vh);
   }
 
   60% {
-    transform: translate(15%, 0%);
+    transform: translate(45vw, 0);
   }
 
   70% {
-    transform: translate(0%, 15%);
+    transform: translate(0, 45vh);
   }
 
   80% {
-    transform: translate(-15%, 35%);
+    transform: translate(-45vw, 105vh);
   }
 
   90% {
-    transform: translate(10%, -10%);
+    transform: translate(30vw, -30vh);
   }
 }
 
@@ -116,24 +121,27 @@ body {
   }
 }
 
-@keyframes text-jerk {
+/* 段落の揺れ: かつては無限アニメーション（text-jerk 67s）だったが、
+   posts.js が単発で発火させる方式に変更。変位量は旧版と同一。
+   平均的に常に約2段落が揺れている旧設計の密度を維持 */
+@keyframes text-jerk-once {
 
   0%,
-  94%,
-  96%,
   100% {
     transform: translate(0, 0) skew(0);
-    filter: blur(0);
   }
 
-  95% {
+  30% {
     transform: translate(-1.5px, 0.5px) skew(0.5deg);
-    filter: blur(0.2px);
   }
 
-  97% {
+  60% {
     transform: translate(1.5px, -1px) skew(-0.2deg);
   }
+}
+
+.post-content p.jerk {
+  animation: text-jerk-once 3s ease-in-out;
 }
 
 @keyframes spooky-fade {
@@ -377,7 +385,9 @@ body {
   height: 100%;
   background: #900;
   opacity: 0.05;
-  animation: pulse-red 8s infinite ease-in-out;
+  /* なめらか補間（60fps）→ 2回/秒の離散ステップに。1ステップの不透明度変化は
+     約0.006で視覚的にはなめらかと同一。ヒーロー全面の合成負荷を1/30に */
+  animation: pulse-red 8s steps(16) infinite;
 }
 
 
@@ -694,7 +704,9 @@ body {
 .post-content p {
   margin-bottom: 2em;
   text-align: justify;
-  animation: text-jerk 67s infinite;
+  /* 揺れ演出は posts.js が定期的に .jerk クラスで発火させる。
+     無限アニメーションだと各段落にコミポジタレイヤーが常時残留し、
+     スクロール時のレイヤー爆発（再ラスタライズ）でカクつくなるため */
   text-indent: 1em;
 }
 
@@ -707,16 +719,6 @@ body {
   text-align: center;
 }
 
-.post-content p:nth-child(2n) {
-  animation-duration: 91s;
-  animation-delay: 13s;
-}
-
-.post-content p:nth-child(3n) {
-  animation-duration: 113s;
-  animation-delay: 29s;
-}
-
 .post-content em {
   display: block;
   text-align: center;
@@ -724,7 +726,8 @@ body {
   color: #666;
   margin-top: -1em;
   margin-bottom: 2em;
-  animation: spooky-fade 8s infinite ease-in-out;
+  /* 同上: 2回/秒の離散ステップ化（1ステップΔ不透明度≈0.025、視覚差なし） */
+  animation: spooky-fade 8s steps(16) infinite;
 }
 
 .site-content a {
