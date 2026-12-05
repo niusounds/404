@@ -1,7 +1,8 @@
 ---
 layout: post
 title: "La Dame Blanche du Phare —ブリタンの灯台に現れる白夫人"
-date:2026-08-09excerpt: "ブルターニュの岩海岸で、嵐が来るたび灯台には白い影の女が現れ、次に消える男の名を灯籠に刻んでいた。"
+date: 2026-08-09
+excerpt: "ブルターニュの岩海岸で、嵐が来るたび灯台には白い影の女が現れ、次に消える男の名を灯籠に刻んでいた。"
 categories: [horror, folklore]
 tags:
   - legend
@@ -12,7 +13,7 @@ tags:
 
 # La Dame Blanche du Phare
 
-![ブルターニュの嵐の中で、黒岩の上に立つ灯台と現れる白夫人](assets/images/2026-08-horror-white-lady-phare.svg)
+![ブルターニュの嵐の中で、黒岩の上に立つ灯台と現れる白夫人](/assets/images/2026-08-horror-white-lady-phare.svg)
 
 > この物語はブルターンヌ地方に代々語り継がれてきた伝承である。灯台守の娘が嵐で姿を消し、それから二十年も灯籠には「白夫人」の名が刻まれた。
 

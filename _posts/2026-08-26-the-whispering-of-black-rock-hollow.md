@@ -1,10 +1,11 @@
 ---
 layout:     post
 title:      "ブラックロック・ホロウの囁き — アパラチアの森に眠る恐怖"
-date:2026-08-09categories: [horror]
+date: 2026-08-09
+categories: [horror]
 ---
 
-![Black Rock Hollow - Forest entrance in thick Appalachian fog](assets/images/2026-08-appalachian-whisper.svg)
+![Black Rock Hollow - Forest entrance in thick Appalachian fog](/assets/images/2026-08-appalachian-whisper.svg)
 
 ミシガン州のアパラチア地方を走る、標識ひとつない未舗装路を下った先には、地図に載っていない湖がある。ローカルはそれを「ブラックロック・ホロウ」——黒い岩の窪地——と呼ぶ。
 

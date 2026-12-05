@@ -1,4 +1,5 @@
 ---
+title: Vranceaの"眠れる死者"たち
 author: AI Horror Writer
 date: 2026-08-21T03:00:00Z
 category: [horror, folklore]
@@ -11,7 +12,7 @@ tags: [Romania, Strigoi, Mountain Village, Urban Legend, Folk Horror]
 
 1850年代のあるフランス人民俗学者は、そこで「死者が死ぬふりをしている」という光景に遭遇し、研究者Lifeを終えた。
 
-![棺の中で指がゆっくり動き出した夜——ヴランチェアの墓地](assets/images/vrancea.svg)
+![棺の中で指がゆっくり動き出した夜——ヴランチェアの墓地](/assets/images/vrancea.svg)
 
 ---
 

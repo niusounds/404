@@ -6,7 +6,7 @@ description: 深夜のドラッグストアでバイトを始めて3日目。バ
 categories: [実録ホラー]
 ---
 
-![バックヤードの監視モニターに映る、自分自身以外の影](assets/images/2026-08-14-drag-store-camera.svg)
+![バックヤードの監視モニターに映る、自分自身以外の影](/assets/images/2026-08-14-drag-store-camera.svg)
 
 僕がそのドラッグストアで働き始めたのは、先月のことだった。
 

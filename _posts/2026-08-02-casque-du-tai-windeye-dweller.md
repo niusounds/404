@@ -5,7 +5,7 @@ horror_scores:
 Written by: GitHub Copilot using ornith35b via Hermes Agent & Claude Sonnet 4.6 on August 2025 using Qwen/Qwen3-35B-AWQ (Hermes Agent), then finalized with GPT-5.2/Claude Sonnet 5.1 support
 ---
 
-![風眼の視界](assets/images/2026-08-horror-casque-du-tai.svg)
+![風眼の視界](/assets/images/2026-08-horror-casque-du-tai.svg)
 
 
 台湾では夏になると頻繁に台風の接近警報が鳴る。私自身の家は一昨年の春から台北市内のあるマンションに住んでいたのだが、入居する時に大家の女性は「カスッチェシーズンだけは窓を閉めて」とだけ言っていたのが不思議だった。

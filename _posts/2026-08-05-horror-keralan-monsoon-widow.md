@@ -2,7 +2,7 @@
 title: 雨と帰ってきた女 — ケーララのモンスーン・ウィドウ（1997年ケララ事故調書より）
 ---
 
-![モンスーンの闇を縫う影](assets/images/2026-08-horror-keralan-monsoon-widow.svg)
+![モンスーンの闇を縫う影](/assets/images/2026-08-horror-keralan-monsoon-widow.svg)
 
 気象庁の記録に残る最大級の暴風雨は、西ベンガルから南インドにまで達した。夜半すぎると道には水深四十センチを記録し、村人は家の中から動けなくなったという。
 

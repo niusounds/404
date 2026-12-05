@@ -2,7 +2,7 @@
 layout: post
 title: "深夜2時のインターホン"
 date: 2026-08-25 02:00:00 +0900
-categories: jekyll horror
+categories: [horror]
 ---
 
 ![深夜のインターホン](/assets/images/2026-08-25-night-intercom.svg)

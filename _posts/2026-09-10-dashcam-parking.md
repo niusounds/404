@@ -5,7 +5,7 @@ categories: [実録ホラー]
 published: true
 ---
 
-![深夜の駐車場と、後部座席に座るシルエット](assets/images/2026-09-10-dashcam-parking.svg)
+![深夜の駐車場と、後部座席に座るシルエット](/assets/images/2026-09-10-dashcam-parking.svg)
 
 知人の話だ。彼の名前は田中（仮名）、三十一歳、東京・世田谷のマンションで一人暮らしをしているIT企業員である。
 

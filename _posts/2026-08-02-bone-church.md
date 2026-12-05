@@ -44,4 +44,4 @@ categories: [horror, european-folklore]
 
 ---
 
-![地下骨室の入口 ― ローズウィンドウの灯に照らされた暗く狭い階段](assets/images/2026-08-horror-bone-church.svg)
+![地下骨室の入口 ― ローズウィンドウの灯に照らされた暗く狭い階段](/assets/images/2026-08-horror-bone-church.svg)

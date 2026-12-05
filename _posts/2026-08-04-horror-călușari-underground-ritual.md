@@ -1,6 +1,11 @@
+---
+title: ロマン派地下墓窟：カルゥシャリの夜
+date: 2026-08-04
+---
+
 # ロマン派地下墓窟：カルゥシャリの夜
 
-![闇に眠る地下の祭囃子](assets/images/2026-08-horror-casulari-ritual.svg)
+![闇に眠る地下の祭囃子](/assets/images/2026-08-horror-casulari-ritual.svg)
 
 ## イントロ
 

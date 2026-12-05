@@ -4,7 +4,7 @@ date: 2026-09-22 02:00:00 +0900
 categories: [実録ホラー]
 ---
 
-![深夜の研究室](assets/images/2026-09-22-research-chair.svg)
+![深夜の研究室](/assets/images/2026-09-22-research-chair.svg)
 
 僕が学部四年の頃、研究室のことが今でも夢に出てくる。
 

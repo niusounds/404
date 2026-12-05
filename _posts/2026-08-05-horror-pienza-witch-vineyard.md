@@ -8,7 +8,7 @@ tags: [La Strega di Pienza, horror story]
 
 ## Pienzaの魔女・ぶどう畑
 
-![枯れた葡萄の木と地面から伸びる手](assets/images/horror-pienza-witch-vineyard.svg)
+![枯れた葡萄の木と地面から伸びる手](/assets/images/horror-pienza-witch-vineyard.svg)
 
 ピエンサ。トスカーナの丘の頂、シエーナの東に佇む街。
 

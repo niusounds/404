@@ -6,7 +6,7 @@ categories: [horror]
 tags: [実録ホラー,自販機,深夜,コンビニ]
 ---
 
-![深夜の自販機](/home/niusounds/404/assets/images/2026-08-horror-vending-machine.svg)
+![深夜の自販機](/assets/images/2026-08-horror-vending-machine.svg)
 
 実話です。友人がコンビニの深夜バイトをしていた時の体験談です。
 

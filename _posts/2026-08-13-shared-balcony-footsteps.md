@@ -4,7 +4,7 @@ date: 2026-08-13
 category: 怪異
 ---
 
-![共有ベランダと隣家の窓。水滴が並ぶ様子](assets/images/2026-08-13-shared-balcony-footsteps.svg)
+![共有ベランダと隣家の窓。水滴が並ぶ様子](/assets/images/2026-08-13-shared-balcony-footsteps.svg)
 
 僕が今のアパートに引っ越してきて、ちょうど三ヶ月になる。
 

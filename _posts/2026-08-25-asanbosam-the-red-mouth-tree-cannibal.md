@@ -1,6 +1,7 @@
 ---
 title: "アサンボサム — 紅い口を持つ木棲みの喰い神"
-date:2026-08-09categories: [horror, global-folklore]
+date: 2026-08-09
+categories: [horror, global-folklore]
 tags: [ghana, akan, witchcraft, africa-horror, urban-legend]
 ---
 
@@ -8,7 +9,7 @@ tags: [ghana, akan, witchcraft, africa-horror, urban-legend]
 
 ガーナ南部のアカン族に伝わる**アサンボサム**（Asanbosam）は、巨大な木の上に棲みつく赤い目の吸血精霊だ。長足のスパイダーのような手足を持ち、木の枝のように偽装しながら通りかかる者を叩き落として食べる。口は紅く、牙は骨より硬い。ある伝承では、アサンボサムが人間の姿に化けて村に入り込み、信じた者だけをそっと食べていくとされる。
 
-![アサンボサムの棲む赤い森](assets/images/2026-08-asanbosam-red-tree-cannibal.svg)
+![アサンボサムの棲む赤い森](/assets/images/2026-08-asanbosam-red-tree-cannibal.svg)
 
 ---
 

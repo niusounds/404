@@ -1,6 +1,11 @@
+---
+title: ラ・カラベラ：背中を追われる影。フランスと北イタリアの山岳集落に棲む追跡死霊
+date: 2026-08-05
+---
+
 # ラ・カラベラ：背中を追われる影。フランスと北イタリアの山岳集落に棲む追跡死霊
 
-![La Calavera — 背後に忍び寄る影法師](./assets/images/2026-08_05/shadow_demon.svg)
+![La Calavera — 背後に忍び寄る影法師](/assets/images/2026-08_05/shadow_demon.svg)
 
 ---
 

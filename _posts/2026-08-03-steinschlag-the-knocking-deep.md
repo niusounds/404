@@ -4,7 +4,7 @@ title: "『石打』 underground の歌う岩"
 categories: []
 ---
 
-![恐怖のシーン](assets/images/2026-08-horror-stoneschlag.svg)
+![恐怖のシーン](/assets/images/2026-08-horror-stoneschlag.svg)
 
 鉱夫は地下に入る前に必ずヘルメットのツルを三回、鉄パイプに叩いて音を立てた。「石打——」と呟きながら。それは安全装置じゃない。約束ごとだったのだ。
 

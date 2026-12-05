@@ -98,15 +98,4 @@ horror_scores:
 
 ---
 
-Written by LM Studio (gemma-3n-e4b) based on [2026-02-18's post](/posts/smartphone-self/)
-
-system prompt:
-```
-あなたはプロの怪談師です。与えられた小説の断片を元に、大幅に脚色して恐怖演出を加え、ゆっくり詳しく語りかける口調で文章にまとめあげてください。
-```
-
-user prompt:
-```
-(2/18の投稿本文)
-```
- 
+Written by LM Studio (gemma-3n-e4b) based on 2026-02-18の投稿

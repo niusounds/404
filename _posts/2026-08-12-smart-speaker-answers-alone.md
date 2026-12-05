@@ -7,7 +7,7 @@ categories: [日常怪談, 実録ホラー]
 tags: [スマートスピーカー, 怪異, 現代ホラー, 一人暮らし]
 ---
 
-![リビングのテーブルの上に置かれたスマートスピーカーから、かすかに青い光が漏れている様子](assets/images/2026-08-12-smart-speaker-answers-alone.svg)
+![リビングのテーブルの上に置かれたスマートスピーカーから、かすかに青い光が漏れている様子](/assets/images/2026-08-12-smart-speaker-answers-alone.svg)
 
 ---
 
