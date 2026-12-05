@@ -85,7 +85,7 @@
 *   **Chromatic Aberration (色収差)**: 
     `drop-shadow` を複数重ね、それぞれに異なる色（赤と青）を指定することで、アナログモニタが故障した際のような色のズレを擬似的に再現しています。
 *   **HTML5 Canvas Noise**:
-    `ImageData` を直接操作してピクセルごとにランダムなグレースケール値を生成することで、オーバーレイとしての砂嵐（ノイズ）を作成しています。
+    `ImageData` を直接操作してピクセルごとにランダム値を生成することで、オーバーレイとしての砂嵐（ノイズ）を作成しています。負荷対策として、半解像度で描画して `image-rendering: pixelated` で引き伸ばし、バッファを再利用するとともに、非表示（opacity: 0）の間は描画処理を丸ごとスキップしています。
 
 ### 2. 聴覚演出 (Audio Implementation)
 *   **Web Speech API (SpeechSynthesis)**: 

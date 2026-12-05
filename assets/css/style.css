@@ -34,10 +34,12 @@ body {
 .film-grain::before {
   content: "";
   position: absolute;
-  top: -100%;
-  left: -100%;
-  width: 300%;
-  height: 300%;
+  /* 動きはvw/vh指定（画面上の移動量は従来と同一）。はみ出し防止に必要な
+     最小限の面積に縮小（300%×300%→約64%、テクスチャメモリも同比例に削減） */
+  top: -110vh;
+  left: -50vw;
+  width: 200vw;
+  height: 290vh;
   opacity: 0.06;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.2' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
   animation: grain-animation 0.5s steps(4) infinite;
@@ -55,7 +57,9 @@ body {
     radial-gradient(circle, transparent 50%, rgba(0, 0, 0, 0.5) 100%),
     repeating-linear-gradient(0deg, transparent 0, rgba(0, 0, 0, 0.05) 1px, transparent 2px);
   opacity: 0.6;
-  animation: flicker 0.15s infinite;
+  /* 0.15s×60fps連続補間 → 同周波数（約7回/秒）の離散値に。
+     振幅・周期は同じなのに、全画面合成が毎フレームではなくなる */
+  animation: flicker 0.6s steps(4) infinite;
 }
 
 @keyframes grain-animation {
@@ -66,39 +70,39 @@ body {
   }
 
   10% {
-    transform: translate(-5%, -10%);
+    transform: translate(-15vw, -30vh);
   }
 
   20% {
-    transform: translate(-15%, 5%);
+    transform: translate(-45vw, 15vh);
   }
 
   30% {
-    transform: translate(7%, -25%);
+    transform: translate(21vw, -75vh);
   }
 
   40% {
-    transform: translate(-5%, 25%);
+    transform: translate(-15vw, 75vh);
   }
 
   50% {
-    transform: translate(-15%, 10%);
+    transform: translate(-45vw, 30vh);
   }
 
   60% {
-    transform: translate(15%, 0%);
+    transform: translate(45vw, 0);
   }
 
   70% {
-    transform: translate(0%, 15%);
+    transform: translate(0, 45vh);
   }
 
   80% {
-    transform: translate(-15%, 35%);
+    transform: translate(-45vw, 105vh);
   }
 
   90% {
-    transform: translate(10%, -10%);
+    transform: translate(30vw, -30vh);
   }
 }
 
@@ -116,6 +120,8 @@ body {
   }
 }
 
+/* filter: blur は削除: 0.2px は視認不可能なのに、各段落で恒久的な
+   フィルタサーフェス（再ラスタライズ対象）を生んでいた。揺れ（transform）は維持 */
 @keyframes text-jerk {
 
   0%,
@@ -123,12 +129,10 @@ body {
   96%,
   100% {
     transform: translate(0, 0) skew(0);
-    filter: blur(0);
   }
 
   95% {
     transform: translate(-1.5px, 0.5px) skew(0.5deg);
-    filter: blur(0.2px);
   }
 
   97% {
