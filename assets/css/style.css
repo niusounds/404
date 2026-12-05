@@ -121,24 +121,27 @@ body {
   }
 }
 
-/* filter: blur は削除: 0.2px は視認不可能なのに、各段落で恒久的な
-   フィルタサーフェス（再ラスタライズ対象）を生んでいた。揺れ（transform）は維持 */
-@keyframes text-jerk {
+/* 段落の揺れ: かつては無限アニメーション（text-jerk 67s）だったが、
+   posts.js が単発で発火させる方式に変更。変位量は旧版と同一。
+   平均的に常に約2段落が揺れている旧設計の密度を維持 */
+@keyframes text-jerk-once {
 
   0%,
-  94%,
-  96%,
   100% {
     transform: translate(0, 0) skew(0);
   }
 
-  95% {
+  30% {
     transform: translate(-1.5px, 0.5px) skew(0.5deg);
   }
 
-  97% {
+  60% {
     transform: translate(1.5px, -1px) skew(-0.2deg);
   }
+}
+
+.post-content p.jerk {
+  animation: text-jerk-once 3s ease-in-out;
 }
 
 @keyframes spooky-fade {
@@ -701,7 +704,9 @@ body {
 .post-content p {
   margin-bottom: 2em;
   text-align: justify;
-  animation: text-jerk 67s infinite;
+  /* 揺れ演出は posts.js が定期的に .jerk クラスで発火させる。
+     無限アニメーションだと各段落にコミポジタレイヤーが常時残留し、
+     スクロール時のレイヤー爆発（再ラスタライズ）でカクつくなるため */
   text-indent: 1em;
 }
 
@@ -712,16 +717,6 @@ body {
 
 .post-content p:has(img) {
   text-align: center;
-}
-
-.post-content p:nth-child(2n) {
-  animation-duration: 91s;
-  animation-delay: 13s;
-}
-
-.post-content p:nth-child(3n) {
-  animation-duration: 113s;
-  animation-delay: 29s;
 }
 
 .post-content em {
