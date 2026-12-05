@@ -4,7 +4,7 @@ title: "シェアハウスの共同キッチンで、毎晩誰かが「あ、ご
 date: 2026-08-29 03:00:00 +0900
 ---
 
-![shared house kitchen](assets/images/2026-08-29-shared-house-kitchen.svg)
+![shared house kitchen](/assets/images/2026-08-29-shared-house-kitchen.svg)
 
 去年の冬、私は東京・世田谷のシェアハウスに引っ越した。二人一室の部屋をシェアするタイプの物件で、キッチンと浴室、トイレが共同。家賃は都心のワンルームより安かったので、最初は「ラッキー」って思ってた。
 

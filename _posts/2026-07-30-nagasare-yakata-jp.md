@@ -6,7 +6,7 @@ permalink: /posts/nagasare-yakata/
 excerpt_separator: <!-- more -->
 ---
 
-![深海の住人](assets/images/2026-08-horror-nagasare-yakata.svg)
+![深海の住人](/assets/images/2026-08-horror-nagasare-yakata.svg)
 
 東京湾を渡る深夜フェリー。最後の下船客が降り立ったのは平成の初めの頃だったろうか。伊豆大島・大瀬崎港には薄明の空と、遠くに見える富士山のシルエットだけが残っていた。
 

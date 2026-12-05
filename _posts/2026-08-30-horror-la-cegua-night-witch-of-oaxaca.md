@@ -1,13 +1,14 @@
 ---
 title: "La Cegua — Oaxacān no Kage"
-date:2026-08-09tags: [horror, folk-oriente-mexicooaxaca-oaxaca]
+date: 2026-08-09
+tags: [horror, folk-oriente-mexicooaxaca-oaxaca]
 
 ---
 # 「La Cegua ─ アオアカンノカゲ」
 
 > **モティアフ:** La Cegua（ラ・セグア） — 南メキシコ、オアハカからプエブラ一帯の伝承に登場する夜魔。鳥と人間の融合体。
 
-![La Cegua](assets/images/2026-08-horror-la-cegua-night-witch.svg)
+![La Cegua](/assets/images/2026-08-horror-la-cegua-night-witch.svg)
 
 この話は、道路にはまる。
 

@@ -4,7 +4,7 @@ date: 2026-08-20 02:14:00 +0900
 categories: [実録ホラー, 怪異]
 ---
 
-![地下三階の表示と、水に浮かぶ足元](assets/images/2026-08-20-parking-garage.svg)
+![地下三階の表示と、水に浮かぶ足元](/assets/images/2026-08-20-parking-garage.svg)
 
 知人が実際に体験した話なので、そのまま伝える。
 

@@ -5,7 +5,7 @@ date: 2026-08-19 03:00:00 +0900
 categories: [実録ホラー, 現代の怪異]
 ---
 
-![監視カメラの映像](/assets/images/20260819-security-camera.svg)
+![監視カメラの映像](/assets/images/2026-08-19-security-camera.svg)
 
 知人のIT企業勤め、28歳の男性の体験談。
 

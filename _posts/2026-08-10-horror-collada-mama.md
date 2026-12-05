@@ -7,7 +7,7 @@ author: horriblog
 tags: [naga, 南米ホラー，都市伝説]
 ---
 
-![](assets/images/2026-08-horror-collada-mama.svg)
+![](/assets/images/2026-08-horror-collada-mama.svg)
 
 アンデスの高原の道、夜中の1時を回った頃には人もいなかった。
 

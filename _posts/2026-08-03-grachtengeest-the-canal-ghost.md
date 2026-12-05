@@ -17,7 +17,7 @@ type: article
 だが時には戻ってくる者がいた。
 
 
-![アムステルの運河の夜](assets/images/2026-08-horror-canal-ghost.svg)
+![アムステルの運河の夜](/assets/images/2026-08-horror-canal-ghost.svg)
 
 
 ---
@@ -37,7 +37,7 @@ type: article
 観光客が夜にカメラで撮影した写真——水面に映るはずのない影、あるいは誰かが手を伸ばしているように見える水中の手。それらは決して「トリック」ではないと主張する者たちは少なくない。
 
 
-![運河の闇より伸びた手](assets/images/2026-08-horror-canal-ghost.svg)
+![運河の闇より伸びた手](/assets/images/2026-08-horror-canal-ghost.svg)
 
 
 ---
@@ -64,6 +64,6 @@ type: article
 
 ---
 
-![運河には骨が潜る](assets/images/2026-08-horror-canal-ghost.svg)
+![運河には骨が潜る](/assets/images/2026-08-horror-canal-ghost.svg)
 
 

@@ -6,7 +6,7 @@ categories: [horror, norwegian-folklore]
 image: /assets/images/hallingdal-vildet.jpg
 ---
 
-![静寂の山道を歩く人影](assets/images/hallingdal-scene.svg)
+![静寂の山道を歩く人影](/assets/images/hallingdal-scene.svg)
 
 ノルウェー南部ハリンダール地方では、今も昔から語り継がれる恐ろしい伝承がある。**「冬に一人きり山中で遭難すると、見知らぬ案内人が現れ道標を教える」**——その言葉こそ彼らにとって生死分かつ最後の警告だったのだ。\
 \

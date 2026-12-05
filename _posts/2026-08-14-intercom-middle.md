@@ -4,7 +4,7 @@ date: 2026-08-14
 categories: [実録ホラー, 怪異]
 ---
 
-![インターホンのボタンだけが闇の中から光っている様子](assets/images/2026-08-14-intercom-middle.svg)
+![インターホンのボタンだけが闇の中から光っている様子](/assets/images/2026-08-14-intercom-middle.svg)
 
 これは自分の話だ。
 

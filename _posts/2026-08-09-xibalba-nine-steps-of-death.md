@@ -7,7 +7,7 @@ tags: [xibalba, maya-underworld, yucatan, death-journey, horror, mesoamerican-le
 excerpt: "カンペチェの夜道で地中で目覚めた男は、九つ目の段階でも『死』を認めることを拒んだ。しかしそれは彼の運命の問いに過ぎなかった。"
 ---
 
-![石灰岩の洞窟に浮かぶ青緑色のマヤの下界の底](assets/images/2026-08-horror-xibalba-underworld.svg)
+![石灰岩の洞窟に浮かぶ青緑色のマヤの下界の底](/assets/images/2026-08-horror-xibalba-underworld.svg)
 
 ## 九段目を越えた男は、なぜ「名前」だけを聞かれ続けたのか
 

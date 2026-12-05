@@ -6,7 +6,7 @@ categories: [実録ホラー, 怪異]
 tags: [マンション, 郵便受け, 実話, 都市怪異]
 ---
 
-![郵便受けの廊下](assets/images/2026-08-20-mail-slot-paper.svg)
+![郵便受けの廊下](/assets/images/2026-08-20-mail-slot-paper.svg)
 
 知人の話だ。
 

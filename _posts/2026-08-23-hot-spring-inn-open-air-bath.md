@@ -4,7 +4,7 @@ date: 2026-08-23 00:00:00 +0900
 categories: [実録ホラー, 怪異]
 ---
 
-![露天風呂の水面](assets/images/2026-08-23-hot-spring-inn-bath.svg)
+![露天風呂の水面](/assets/images/2026-08-23-hot-spring-inn-bath.svg)
 
 知人が去年の夏に経験した話だ。
 

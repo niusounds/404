@@ -4,7 +4,7 @@ title: "スマートスピーカーが、寝ている私の名を呼んで歌い
 date: 2026-08-31 03:00:00 +0900
 ---
 
-![スマートスピーカー](assets/images/2026-08-31-smart-speaker-lullaby.svg)
+![スマートスピーカー](/assets/images/2026-08-31-smart-speaker-lullaby.svg)
 
 これは私の話だ。
 

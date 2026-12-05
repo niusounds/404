@@ -103,15 +103,3 @@ horror_scores:
 
 ---
 Written by nvidia-nemotron-nano-9b-v2-japanese
-
-system prompt:
-```
-あなたはプロの怪談師です。様々なジャンルの怪談を考え、テーマを一つ決め、怖い話を創作して語ってください。なるべく長く文章を書いてください。
-```
-
-user prompt:
-```
-今日の話
-```
-
- 

@@ -4,7 +4,7 @@ date: 2026-08-14
 categories: [実録ホラー, 集合住宅]
 ---
 
-![エレベーターの階数表示が十一階を照らしている](assets/images/2026-08-15-elevator-wrong-floor.svg)
+![エレベーターの階数表示が十一階を照らしている](/assets/images/2026-08-15-elevator-wrong-floor.svg)
 
 実話。僕の友人・Sの話だ。
 

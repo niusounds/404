@@ -8,7 +8,7 @@ tags: [dokkaebi, yokbu-ho, korean-folklore, mountain-legend, horror]
 excerpt: "In the mountain peaks of Gangwon-do, fireflies gather into a fox-spirit's trail. Follow them — but never look back at what trails your footsteps from behind."
 ---
 
-![雪崩れかかった山頂で狐火が浮かぶ暗闇の風景](assets/images/2026-08-horror-dokkaebi-firelight.svg)
+![雪崩れかかった山頂で狐火が浮かぶ暗闇の風景](/assets/images/2026-08-horror-dokkaebi-firelight.svg)
 
 ## お前の後ろに足音はないのか
 

@@ -5,7 +5,7 @@ date: 2026-08-15 03:00:00 +0900
 categories: [実録ホラー, 日常]
 ---
 
-![地下駐車場の怪異](/assets/images/2026-08-15-underground-parking.svg)
+![地下駐車場の怪異](/assets/images/2026-09-02-underground-parking.svg)
 
 これは知人の話だ。
 
