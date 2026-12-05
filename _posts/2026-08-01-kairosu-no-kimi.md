@@ -38,7 +38,7 @@ Zoomの画面で見る自分の後ろには、部屋中が暗く、窓ガラス�
 
 ![reflection][reflection]
 
-[reflection]: ../images/2026-08/reflection.svg
+[reflection]: /assets/images/reflection.svg
 
 <footer style="background:#0a0808;color:#7a3b1e;padding:1.5rem 2rem;display:block;clear:both;margin-top:3rem;font-size:.9em;" markdown="block">
 「リフレクションコール」— 2026-08-01 / horror-cron-auto
